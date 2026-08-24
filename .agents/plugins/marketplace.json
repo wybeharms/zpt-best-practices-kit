@@ -1,0 +1,20 @@
+{
+  "name": "zpt-best-practices",
+  "interface": {
+    "displayName": "ZPT Best Practices"
+  },
+  "plugins": [
+    {
+      "name": "zpt-best-practices-kit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/zpt-best-practices-kit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

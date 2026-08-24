@@ -1,0 +1,41 @@
+{
+  "name": "zpt-best-practices-kit",
+  "version": "1.0.0",
+  "description": "A tiered, read-only-first AI workspace assessment and improvement kit by ZPT Partners.",
+  "author": {
+    "name": "ZPT Partners",
+    "email": "wybe@zptpartners.com",
+    "url": "https://zptpartners.com"
+  },
+  "homepage": "https://zptpartners.com",
+  "repository": "https://github.com/wybeharms/zpt-best-practices-kit",
+  "keywords": [
+    "best-practices",
+    "ai-agent",
+    "workspace",
+    "instructions",
+    "folders",
+    "assessment",
+    "claude",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ZPT Best Practices Kit",
+    "shortDescription": "Assess and improve an AI workspace.",
+    "longDescription": "Map an AI file and folder setup, assess the relevant ZPT best-practice tier, and build only approved improvements.",
+    "developerName": "ZPT Partners",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://zptpartners.com",
+    "defaultPrompt": [
+      "Start the ZPT Best Practices Kit.",
+      "Assess this setup against ZPT best practices.",
+      "Review the active instructions and folder structure."
+    ]
+  }
+}

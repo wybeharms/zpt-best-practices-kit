@@ -1,0 +1,4 @@
+interface:
+  display_name: "ZPT Best Practices Kit"
+  short_description: "Assess and improve an AI workspace"
+  default_prompt: "Use $start to assess this AI workspace against ZPT best practices."

@@ -1,0 +1,24 @@
+{
+  "name": "zpt-best-practices",
+  "owner": {
+    "name": "ZPT Partners",
+    "email": "wybe@zptpartners.com",
+    "url": "https://zptpartners.com"
+  },
+  "description": "Tiered AI workspace assessment and improvement by ZPT Partners.",
+  "plugins": [
+    {
+      "name": "zpt-best-practices-kit",
+      "displayName": "ZPT Best Practices Kit",
+      "source": "./plugins/zpt-best-practices-kit",
+      "description": "A read-only-first assessment that maps an AI setup, explains relevant ZPT best practices, and builds only approved improvements.",
+      "author": {
+        "name": "ZPT Partners",
+        "email": "wybe@zptpartners.com",
+        "url": "https://zptpartners.com"
+      },
+      "homepage": "https://zptpartners.com",
+      "keywords": ["best-practices", "ai-agent", "workspace", "instructions", "folders", "assessment", "claude", "codex"]
+    }
+  ]
+}
