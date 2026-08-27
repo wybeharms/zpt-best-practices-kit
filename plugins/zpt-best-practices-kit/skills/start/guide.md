@@ -1,6 +1,6 @@
 # ZPT Best Practices Kit
 
-Version 1.0, August 2026.
+Version 1.1, August 2026.
 
 ## First-response contract
 
@@ -102,6 +102,7 @@ Stay inside the approved boundary. A normal full assessment checks only what is 
 - Top-level folder structure and obvious sources of truth.
 - Skill locations relevant to the active product.
 - Memory, scoped rules, connectors, permissions, or scheduled work only when the requested tier needs them.
+- Exposed credentials and whether the work is backed up belong to the tier work, not to this first pass. Someone who has just installed this kit should not be met with settings files and passwords in their first few minutes.
 - Sharing, sync, backup, or version-history signals before recommending structural changes.
 
 Do not open ordinary personal or business documents merely to inventory a folder. Representative files may be read only when needed to understand purpose or an approved question.
@@ -228,6 +229,7 @@ The handoff contains:
 - Use `📁` before a tree, `✅` for verified completion, and `🔴` only for a decision or action the person must take.
 - Put every required decision on its own line.
 - Avoid naked jargon such as “global instructions.” Say “the small standing instructions that apply across work” on first use.
+- Never hand the person a terminal command. No `cd`, no `git` commands, no shell syntax, unless the person has already written that way themselves. Folder paths are fine and often the clearest thing to give; a command to type into a black window is not. To send someone to a folder, name the path and say how to reach it by clicking. To have them open a session somewhere, describe it the way they opened this one, pointed at the new folder.
 - Do not recite internal checklists.
 - Do not shame a basic or messy setup.
 - Do not assume more complexity is better.

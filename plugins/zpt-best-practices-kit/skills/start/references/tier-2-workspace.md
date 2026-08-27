@@ -98,11 +98,20 @@ A skill should encode a proven task, not compensate for a process that is still 
 ## Assess memory and context
 
 - Identify which memory system the active product actually uses.
+- Read every existing memory file and its index in full before proposing a single change to them. A stored fact that is stale, duplicated, or points at a folder that no longer exists is invisible until the file is actually opened.
 - Separate always-loaded instructions from agent-written memory and ordinary project notes.
 - Remove or consolidate duplicates only after the source of truth is known.
 - Keep passing chatter out of durable memory.
 - Keep durable corrections and decisions easy to retrieve.
 - Verify that a new session can find the right context without loading everything.
+
+## Exposed credentials and whether the work is backed up
+
+Both checks belong here, in the detailed pass, never in the opening exchange.
+
+- While reading in-scope files, watch for a password, key, or access token sitting in a saved-remote address, a settings file, or a stray notes file. Anything live is reported the moment it is seen, in plain words, with the plain fix. It never waits for the closing summary.
+- Work out from the folder itself whether it keeps version history and whether recent saved versions have been sent to a shared copy. Never ask whether the person uses these tools; the folder answers that.
+- Explain it only to someone who already uses it, and use the everyday comparison: saving a labeled version is like keeping last Tuesday's draft of a Word document, and sending it to the shared copy is what actually gets it to other people. Saved but never sent means the work sits on one computer only, looking safe and not backed up.
 
 ## What solid looks like
 
