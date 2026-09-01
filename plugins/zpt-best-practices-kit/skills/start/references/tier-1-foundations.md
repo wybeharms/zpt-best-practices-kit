@@ -95,6 +95,7 @@ The exact filenames and instruction surfaces come from the active product.
 | A project instruction file in the wrong folder | Place it at the intended project root after the current load chain is verified. |
 | Several conflicting instruction files | Show the load order and consolidate each rule into one appropriate layer. |
 | The person opens too deep for the product's discovery model | Show the real tree and the folder that should be opened. |
+| The person opens above the project folder, so its instructions do not load at the start of a session | Confirm whether the wider root is deliberate, as it often is when one session must see two folders. If it is, name the folder and its instructions file in the product-wide layer and instruct that it be read first. If not, open the session in the folder. |
 | A file exists but does not load | Fix placement or product configuration, then verify in a fresh session. |
 | Secrets inside instructions | Stop normal implementation and propose a secure removal and credential-rotation plan. |
 

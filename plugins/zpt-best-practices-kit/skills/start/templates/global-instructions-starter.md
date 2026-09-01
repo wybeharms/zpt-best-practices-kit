@@ -12,7 +12,7 @@ Show the filled proposal before writing or pasting it. Remove every unused secti
 ```markdown
 # Product-wide agent instructions
 
-These instructions apply across the work available to this product. Instructions for a particular folder add local context and exceptions.
+These instructions apply across the work available to this product. Instructions for a particular folder add local context and exceptions, and they load only when the session is in that folder, so this file names where they live.
 
 ## Person and language
 
@@ -41,9 +41,11 @@ These instructions apply across the work available to this product. Instructions
 
 ## Computer or account map
 
-| Location or source | Purpose | Private or shared | Sync | Backup or version history |
-|---|---|---|---|---|
-| `{{confirmed-location}}` | {{purpose}} | {{boundary}} | {{service-or-none}} | {{protection-or-unverified}} |
+| Location or source | Purpose | Own instructions file | Private or shared | Sync | Backup or version history |
+|---|---|---|---|---|---|
+| `{{confirmed-location}}` | {{purpose}} | {{yes-or-no}} | {{boundary}} | {{service-or-none}} | {{protection-or-unverified}} |
+
+- A folder's own instructions file is not guaranteed to load when the session starts somewhere else. For work belonging to a folder above, open the session in that folder, or read its instructions file first and follow it.
 
 ## Privacy and sharing boundaries
 
