@@ -44,7 +44,7 @@ Current normal instruction layers:
 
 At launch, Claude Code loads `CLAUDE.md` and `CLAUDE.local.md` files from the current working directory and every ancestor directory. Opening Claude Code deeper inside a folder therefore normally keeps ancestor instructions. Instructions in child directories load on demand when Claude works with files there.
 
-Claude Code does not natively treat `AGENTS.md` as its instruction file. A `CLAUDE.md` can import `AGENTS.md`, or a deliberate symlink can point to it.
+Recent versions of Claude Code read `AGENTS.md` by themselves, but only when there is no `CLAUDE.md` in the working directory or above it. When both exist, Claude reads only `CLAUDE.md`, so put an `@AGENTS.md` import in the `CLAUDE.md` next to it. Older versions read `CLAUDE.md` only. A symlink also works, but on Windows it can arrive as a plain text file, so prefer the import.
 
 Run `/memory` in a fresh session to verify exact loaded instruction paths. Use `/context` to inspect context usage.
 
